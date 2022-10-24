@@ -40,11 +40,16 @@ DATABASE_URL=sqlite:///dev.db
 
 ## Features To Add
 
-* Adding albums component
+* Adding video component
+* Adding comments component
+* Adding playlist component
+* Adding likes component
+* Adding tags component
+* Adding subscribe component
+* Adding search component
 
 
 ## Challenges
-* Formatting explore page css was our biggest struggle.
 
 
 
