@@ -26,65 +26,32 @@
 * While on any page of the site:
    * I can log out of my account and be redirected to a splash page showing all Images so that I can easily log out to keep my information secure.
 
-Viewing Images
-As a logged-in or logged-out user, I want to be able to view a selection of all the Images.
+Viewing Videos
+As a logged-in or logged-out user, I want to be able to view a library of all videos.
 
  ### When I'm on the / page:
-* I can view all the most recently posted images.
-* So that I can read and interact with the posted images.
-* As a logged-in or logged-out user, I want to be able to view a specific image and its associated Comments and Likes.
+* I can view all videos.
 
-### When I'm on the /:id page:
- * I can leave a comment on the image, to leave thoughts on the image.
-   * I can view the content of the Images, as well as the associated Comments and Likes.
+### When I'm on the /:videoId page:
+ * I can comment on the video, edit my comment, and delete my comments if I choose.
+ * I can watch the video and look at other users comments
 
-### Updating Images
-* As a logged-in user, I want to be able to edit my images by clicking an Edit button associated with the image anywhere that image appears.
-### When I'm on the users/:id/images:
-  * I can click "Edit" to make permanent changes to the image I have posted.
-So that I can fix any errors I make in my images.
+### Creating Videos
+* As a logged-in user, I want to be able to upload my videos and see them in the video feed as well as in my channel.
 
-### Deleting Images
-* As a logged-in user, I want to be able to delete my images by clicking a Delete button associated with the image anywhere that image appears.
-### When I'm on the  /users/:id/images page:
-  * I can click "Delete" to permanently delete an image I have posted so that when I realize I shouldn't have publicly said something, I can easily remove it.
+### Editing and Deleting Videos
+* As a logged-in user, I want to be able to edit and delete my videos on my channel page.
 
 Viewing Comments
-* As a logged-in or logged-out user, I want to be able to view a selection of all the comments.
+* As a logged-in or logged-out user, I want to be able to view all comments on a video.
 
 ### Create Comments
-* As a logged-in user, I want to be able to post new comments.
-* I can write and submit a new comment.
-* So that I can share my thoughts and memes with my friends.
+* As a logged-in user, I want to be able to post new comments on the video details page
 
-### When I'm on the / page:
- * I can view all the most recently posted comments.
-   * So that I can read and interact with the posted comments.
-     * As a logged-in or logged-out user, I want to be able to view a specific comment and its associated Comments and Likes.
+### Update Comments
+* As a logged-in user, I want to be able to edit my comments on the video details page
 
-### When I'm on the /:id page:
-   * I can view the content of the comment, as well as the associated Comments and Likes.
+### Delete Comments
+* As a logged-in user, I want to be able to delete my comments on the video details page
 
-### Updating Comments
-* As a logged-in user, I want to be able to edit my comments by clicking an Edit button associated with the comment anywhere that comment appears.
-### When I'm on the users/:id/comment:
-  * I can click "Edit" to make permanent changes to the comment I have posted.
-So that I can fix any errors I make in my comment.
-
-### Deleting comment
-* As a logged-in user, I want to be able to delete my comment by clicking a Delete button associated with the comment anywhere that comment appears.
-### When I'm on the  /users/:id/comment page:
-  * I can click "Delete" to permanently delete a comment I have posted so that when I realize I shouldn't have publicly said something, I can easily remove it.
-
-### When I'm on the / page:
- * I can view all images and the number of likes an image has.
-  * So that I can read and interact with the liked images.
-
-### When I'm on the /:id page:
- * I can view the number of likes and comments on the same page.
-
-### Removing Like
-* As a logged-in user, I want to be able to uncheck my likes by clicking the like button.
-
-* I can click "Unlike" to remove the liked image that I previously liked so that when I realize I don't like something, I can just unlike the image.
 
