@@ -1,8 +1,8 @@
 Welcome to the Youtube-Clone wiki!
 
-Klickr Project is a clone of Flickr that is centered around sharing images and looking at images relatable to you. Users can browse images to find inspiration for themselves or to use images for personal projects.
+You2oob Project is a Youtube clone that allows users to share videos and interact with other channels. Users can upload videos, follow other users, comment on, and like videos.
 
-Link to test out website: https://klickr-group.herokuapp.com/
+Link to test out website: you200b heroku
 
 ## Tech Stack
   Frameworks, Libraries, and Platforms:
@@ -31,10 +31,11 @@ Link to test out website: https://klickr-group.herokuapp.com/
 
 # Environment Info
 ```
-PORT=8000
-DB_FILE=db/dev.db
-JWT_SECRET=«generate_strong_secret_here» 
-JWT_EXPIRES_IN=604800
+REACT_APP_BASE_URL=http://localhost:5000
+
+
+SECRET_KEY=<<generate_random_string_here>>
+DATABASE_URL=sqlite:///dev.db
 ```
 
 ## Features To Add
