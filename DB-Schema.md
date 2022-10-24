@@ -1,1 +1,2 @@
-![Youtube DB Schema](https://user-images.githubusercontent.com/98255418/197627143-cb6f425e-90ce-4afd-a4f0-4b1965e9f313.png)
+
+![Youtube DB Schema](https://user-images.githubusercontent.com/98255418/197637878-f7551232-d79b-42da-8872-82d5b462b71a.png)
