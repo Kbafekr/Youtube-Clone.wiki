@@ -20,12 +20,6 @@ This page displays a signup form.
 
 ## `/`
 
-This page will display for sign-out/logged-out users with links to sign-in and log-in.
-
-* `GET /`
-* `GET /signup`
-* `GET /login`
-
 ## `/explore`
 
 This page is where logged-in users are redirected. It displays the most recent Images and their Likes, as well as a navigation bar with login/signup or logout buttons.  Logged in users can Like and comment on the Image on this page.
