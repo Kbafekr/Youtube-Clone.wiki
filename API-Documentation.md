@@ -23,7 +23,7 @@ This page displays a signup form.
 This is the homepage for all users. It displays all videos on the site, two navbars with sign-in, sign-out, and sign-up features.
 Clicking on a video redirects to watch page
 
-* `GET /`
+* `GET /videos`
 
 ## `/watch/:videoId`
 
