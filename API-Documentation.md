@@ -20,37 +20,35 @@ This page displays a signup form.
 
 ## `/`
 
-## `/explore`
+This is the homepage for all users. It displays all videos on the site, two navbars with sign-in, sign-out, and sign-up features.
+Clicking on a video redirects to watch page
 
-This page is where logged-in users are redirected. It displays the most recent Images and their Likes, as well as a navigation bar with login/signup or logout buttons.  Logged in users can Like and comment on the Image on this page.
+* `GET /`
 
-* `GET /explore`
-* `POST /images/:id/likes`
-* `DELETE /images/:id/likes`
+## `/watch/:videoId`
 
-## `/images/upload`
+This page displays a video and plays it. Users that are signed in can create, edit and delete comments.
 
-This page displays a form with which a logged in user can upload a new Image, as well as a navigation bar with login/signup or logout buttons.
-
-* `POST /images/upload`
-
-## `/images/:id`
-
-This page displays individual Images with associated Comments and Likes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the Image, this page also displays an update and delete button.  Logged in users can Like the Image on this page, and can post Comments.  The logged in owners of those Likes and Comments can update or delete them.
-
-* `GET /images/:id`
-* `DELETE /images/:id`
-
-* `POST /images/:id/likes`
-* `DELETE /images/:id/likes`
+* `GET /watch/:videoId`
 
 * `GET /images/:id/comments`
 * `POST /images/:id/comments`
 * `PUT /images/:id/comments/edit`
 * `DELETE /images/:id/comments`
 
-## `/images/:id/edit`
+## `/upload`
 
-This page will display a form with the selected images current information allowing the user to update that information. When successfully submitted it will redirect the user to the images details page.
+This page displays a form in which a user can upload a video
 
-* `PUT /images/:id/edit`
+* `GET /upload/:id`
+* `POST /upload/`
+
+## `/myChannel/`
+
+This page displays a users information along with their videos. Users can edit their videos and their user information
+
+* `GET /channel/:channelId`
+* `PUT /channel/:channelId/edit`
+* `GET /channel/:channelId/videos`
+* `PUT /channel/:channelId/videos/:videoId/edit`
+* `DELETE /channel/:channelId/videos/:videoId/delete`
