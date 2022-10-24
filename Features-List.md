@@ -31,7 +31,7 @@
 * Logged-in users can edit their own playlists.
 * Logged-in users can delete their own playlists.
 
-#Bonus Features
+# Bonus Features
 
 ## tags
 * All users can see tags on video homepage and filter results.
