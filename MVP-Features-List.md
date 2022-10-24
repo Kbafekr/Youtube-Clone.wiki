@@ -14,7 +14,7 @@
 * Logged-in users can delete their own Videos.
 
 ## Comments
-* All users can get comments on video details.
+* All users can see comments on video details.
 * Logged-in users can post comments.
 * Logged-in users can edit their own comments.
 * Logged-in users can delete their own comments.
