@@ -31,9 +31,9 @@ This page displays a video and plays it. Users that are signed in can create, ed
 
 * `GET /watch/:videoId`
 
-* `GET /images/:id/comments`
-* `POST /images/:id/comments`
-* `PUT /images/:id/comments/edit`
+* `GET /watch/:id/comments`
+* `POST /watch/:id/comments`
+* `PUT /watch/:id/comments/edit`
 * `DELETE /images/:id/comments`
 
 ## `/upload`
@@ -43,7 +43,7 @@ This page displays a form in which a user can upload a video
 * `GET /upload/:id`
 * `POST /upload/`
 
-## `/myChannel/`
+## `/myChannel/:channelId`
 
 This page displays a users information along with their videos. Users can edit their videos and their user information
 
