@@ -4,7 +4,7 @@
 * Users can login as a demo user.
 * Users can't use certain features without logging in, such as leaving comments or liking videos.
 
-# Full Features
+# Core Features
 
  ## Videos
 * All users can get all videos from the splash Page.
@@ -19,6 +19,8 @@
 * Logged-in users can edit their own comments.
 * Logged-in users can delete their own comments.
 
+
+# Additional Features
 
 ## Likes
 * Logged-in users can like or dislike the video.
