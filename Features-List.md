@@ -31,7 +31,19 @@
 * Logged-in users can edit their own playlists.
 * Logged-in users can delete their own playlists.
 
+#Bonus Features
 
+## tags
+* All users can see tags on video homepage and filter results.
+* All users can see tags of a video.
+* Logged-in users can post tags on their uploaded videos.
+* Logged-in users can edit their tags on their uploaded videos.
+* Logged-in users can delete their own tags on their uploaded videos.
+
+## Subscribers
+* Logged-in users can subscribe and unsubscribe to other channels.
+* All users can see the number of subscribers on a channel
+* Channels can see their Subscribers channel names and profile pictures
 
 
 
