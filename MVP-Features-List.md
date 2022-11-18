@@ -22,10 +22,10 @@
 
 # Additional Features
 
-## Likes
-* Logged-in users can like or dislike the video.
-* Logged-in users can remove their own like or dislike on the video.
-* Logged-in users can only like and dislike once on a video, they are exclusive actions.
+## Channels
+* Logged-in users can create new channels and set them as active.
+* Logged-in users can edit their channels.
+* Logged-in users can remove channels and associated videos.
 
 ## Playlists
 * All users can get playlists on video homepage.
@@ -46,6 +46,27 @@
 * Logged-in users can subscribe and unsubscribe to other channels.
 * All users can see the number of subscribers on a channel
 * Channels can see their Subscribers channel names and profile pictures
+
+## Likes/Dislikes
+* Logged-in users can like or dislike the video.
+* Logged-in users can remove their own like or dislike on the video.
+* Logged-in users can only like and dislike once on a video, they are exclusive actions.
+
+## Notifications
+* Logged-in users will receive notifications when subscribed channels post new videos.
+* Logged-in users can delete notifications.
+
+## Watch History
+* Logged-in users can see their watch history.
+
+## Watch Later
+* Logged-in users can add and remove videos to a watch later playlist.
+
+## Search Bar
+* Logged-in users can search for videos by title or tag, channels and playlists.
+
+## Hootube Music
+* All users can listen to songs while navigating through application.
 
 
 
