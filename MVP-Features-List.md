@@ -35,7 +35,7 @@
 
 # Bonus Features
 
-## tags
+## Tags
 * All users can see tags on video homepage and filter results.
 * All users can see tags of a video.
 * Logged-in users can post tags on their uploaded videos.
